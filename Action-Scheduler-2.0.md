@@ -67,12 +67,6 @@ There are a number of new hooks available for developers to modify the behavior 
 -   `action_scheduler_maximum_execution_time` - The maximum execution time that Action Scheduler needs to work within when processing actions. See explanation above for more details.
 -   `action_scheduler_use_cpu_execution_time` - Filter whether to use the `getrusage()` function to more accurately calculate execution time. Defaults to true when running on Pantheon, and false everywhere else.
 
-## An Action-Packed Future
-
-These updates are based on numerous things we've learned working with large Subscriptions stores. The changes and new additions will enable us to confidently allow stores to process 100,000s of renewal payments scheduled to occur on the same day. We hope they'll allow your plugins and clients to process large queues of other jobs too, whether they are emails, API requests, database operations or something else.
-
-If you are using Action Scheduler in your plugin, or are interested in using it, please don't be shy, come say "hi" and get involved in its development via the GitHub Repo here: <https://github.com/Prospress/action-scheduler>.
-
 ---
 
 <p align="center">
