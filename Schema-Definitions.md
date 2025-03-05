@@ -9,6 +9,7 @@ CREATE TABLE wp_actionscheduler_actions (
     status varchar(20) NOT NULL,
     scheduled_date_gmt datetime NULL default '0000-00-00 00:00:00',
     scheduled_date_local datetime NULL default '0000-00-00 00:00:00',
+    priority tinyint unsigned NOT NULL default '10',
     args varchar(191),
     schedule longtext,
     group_id bigint(20) unsigned NOT NULL default '0',
